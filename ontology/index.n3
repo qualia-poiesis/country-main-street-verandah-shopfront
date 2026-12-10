@@ -1,0 +1,6 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront> a poiesis:EngineeredArtefact ;
+    dct:title "Country main-street verandah shopfront" ;
+    poiesis:primaryArtefact <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#artefact> .

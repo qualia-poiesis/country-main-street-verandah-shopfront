@@ -1,0 +1,19 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront> a poiesis:CivicStructure ;
+    dct:title "Country main-street verandah shopfront" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#socket-stocking-aref> ;
+    poiesis:hasSelfhoodRecord <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#selfhood> ;
+    poiesis:hasAgencyRecord <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#agency> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#socket_entry_threshold> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#socket_story_plaque> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#socket_vehicle_bay> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#socket_utility_hookup> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/country-main-street-verandah-shopfront#socket_planting_aref> ;
+    poiesis:curbMassKg "12000.0"^^xsd:decimal ;
+    poiesis:groundContact "plinth_y_0" ;
+    poiesis:epochFrom 2013 ;
+    poiesis:epochTo 2026 .
